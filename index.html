@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ندا نجارزاده | هوش مصنوعی و شبکه‌های مخابراتی</title>
+<meta name="description" content="رزومهٔ ندا نجارزاده، دانشجوی دکتری مهندسی کامپیوتر دانشگاه اصفهان؛ هوش مصنوعی، مدل‌های زبانی بزرگ و شبکه‌های مخابراتی">
+<meta name="theme-color" content="#1b36d6">
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.look||"day"}catch(e){}</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<nav aria-label="بخش‌های رزومه">
+  <div class="links"><a href="#projects">طرح‌ها</a><a href="#life">مسیر</a><a href="#skills">مهارت‌ها</a><a href="#talks">افتخارات</a><a href="#courses">دوره‌ها</a><a href="#contact">تماس</a></div>
+  <button type="button" id="look" aria-label="روشن یا تیره کردن صفحه" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18V3z" fill="currentColor"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+</nav>
+
+<header class="hero">
+  <div class="intro">
+    <h1>ندا<br>نجارزاده</h1>
+    <p class="role">دانشجوی دکتری مهندسی کامپیوتر، دانشگاه اصفهان</p>
+    <p>بیش از ۱۰ سال مهندس شبکه‌های مخابراتی بوده‌ام و اکنون هوش مصنوعی و مدل‌های زبانی بزرگ را در صنعت و شهر به کار می‌گیرم.</p>
+    <div class="acts"><a class="btn" href="contact.vcf" download="Neda-Najarzadeh.vcf">ذخیره در مخاطبین</a><a class="btn plain" href="tel:+989130609722">تماس تلفنی</a></div>
+  </div>
+  <div class="map">
+    <div class="net" id="net"><canvas aria-hidden="true"></canvas><img src="files/photo.jpg" alt="ندا نجارزاده" width="206" height="206" draggable="false"></div>
+    <div class="tell" id="tell" hidden><b></b><p></p></div>
+  </div>
+</header>
+
+<main>
+  <section id="projects">
+    <h2>طرح‌هایی که رویشان کار کرده‌ام</h2>
+    <div class="tiles">
+      <article class="rasad">
+        <svg viewBox="0 0 400 260" aria-hidden="true"><path class="ray" style="animation-delay:-0.00s" d="M20 30Q120.0 70.0 200 130"/><circle cx="20" cy="30" r="6"/><path class="ray" style="animation-delay:-0.37s" d="M12 130Q106.0 130.0 200 130"/><circle cx="12" cy="130" r="6"/><path class="ray" style="animation-delay:-0.74s" d="M30 228Q101.0 193.0 200 130"/><circle cx="30" cy="228" r="6"/><path class="ray" style="animation-delay:-1.11s" d="M120 16Q176.0 57.0 200 130"/><circle cx="120" cy="16" r="6"/><path class="ray" style="animation-delay:-1.48s" d="M125 246Q152.5 198.0 200 130"/><circle cx="125" cy="246" r="6"/><path class="ray" style="animation-delay:-1.85s" d="M380 30Q280.0 90.0 200 130"/><circle cx="380" cy="30" r="6"/><path class="ray" style="animation-delay:-2.22s" d="M388 130Q294.0 130.0 200 130"/><circle cx="388" cy="130" r="6"/><path class="ray" style="animation-delay:-2.59s" d="M370 228Q299.0 165.0 200 130"/><circle cx="370" cy="228" r="6"/><path class="ray" style="animation-delay:-2.96s" d="M280 16Q224.0 89.0 200 130"/><circle cx="280" cy="16" r="6"/><path class="ray" style="animation-delay:-3.33s" d="M275 246Q247.5 178.0 200 130"/><circle cx="275" cy="246" r="6"/><g transform="translate(145 75) scale(2.75)"><path fill="#f3b531" d="M8 8h24v24H8z"/><path fill="#f3b531" d="M20 3l17 17-17 17L3 20z"/><path fill="#00727b" d="M12.5 12.5h15v15h-15z"/><path fill="#00727b" d="M20 9.4L30.6 20 20 30.6 9.4 20z"/><circle cx="20" cy="20" r="4" fill="#fff"/></g></svg>
+        <div><em>در حال انجام</em><h3>رصدیار</h3><p>سامانهٔ رصد پژوهشی و خبری فناوری‌های نوین شهری. خبرهای مدیریت شهری را از منابع ایران و جهان گرد می‌آورد و به پرسش‌های پژوهشی با گزارش مستند و نمودار پاسخ می‌دهد.</p></div>
+      </article>
+      <article class="ups">
+        <div><em>در حال انجام</em><h3>پیش‌بینی خرابی برق اضطراری (UPS)</h3><p>نگهداشت پیش‌بینانه با هوش مصنوعی. چه زمانی باید هشدار داد؟ خودتان امتحان کنید:</p></div>
+        <div class="demo" id="demo" hidden>
+          <svg id="plot" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <label for="limit">آستانهٔ هشدار</label><input id="limit" type="range" min="18" max="92" value="56" dir="ltr">
+          <p id="verdict" role="status"></p><small>با دادهٔ نمایشی. خط عمودی سفید، لحظهٔ خرابی است.</small>
+        </div>
+      </article>
+      <article class="oil">
+        <svg viewBox="0 0 240 150" aria-hidden="true"><path d="M20 140h200M95 140l25-78 25 78M106 106h28"/><g class="beam"><path d="M50 62h140"/><path class="fill" d="M44 46q-20 16 0 34l12-4V50zM178 48h26v30h-26z"/></g><path class="rod" d="M38 78v62"/></svg>
+        <em>پایان‌یافته</em><h3>راهکارهای هوشمند صنعت نفت</h3>
+      </article>
+      <article class="tower">
+        <svg viewBox="0 0 240 150" aria-hidden="true"><path d="M120 48l-26 92M120 48l26 92M108 92h24M101 116h38"/><circle class="fill" cx="120" cy="44" r="7"/><g class="waves"><path d="M98 66a31 31 0 010-44M142 22a31 31 0 010 44"/><path d="M80 82a54 54 0 010-76M160 6a54 54 0 010 76"/><path d="M62 98a77 77 0 010-108M178-10a77 77 0 010 108"/></g></svg>
+        <em>پایان‌یافته</em><h3>نصب و راه‌اندازی سیستم‌های مخابراتی</h3>
+      </article>
+    </div>
+  </section>
+
+  <section id="life">
+    <h2>از ۲۰۰۲ تا امروز</h2>
+    <div class="lanes" id="lanes" hidden>
+      <span>تحصیل</span><div class="lane"><button type="button" class="study" data-i="0" style="--a:0.0%;--w:8.0%"><span>دیپلم</span></button><button type="button" class="study" data-i="1" style="--a:12.0%;--w:20.0%"><span>کارشناسی</span></button><button type="button" class="study" data-i="3" style="--a:52.0%;--w:20.0%"><span>ارشد</span></button><button type="button" class="study" data-i="5" style="--a:84.0%;--w:16.0%"><span>دکتری</span></button></div>
+      <span>کار</span><div class="lane"><button type="button" class="work" data-i="2" style="--a:44.0%;--w:16.0%"><span>شبکهٔ دیتا</span></button><button type="button" class="work" data-i="4" style="--a:64.0%;--w:32.0%"><span>شبکهٔ موبایل</span></button></div>
+    </div>
+    <div class="chapters" id="chapters">
+      <article class="study"><p class="when">۲۰۰۲<span>تا</span>۲۰۰۴</p><div><h3>دیپلم علوم تجربی</h3><p class="place">اصفهان</p></div></article>
+      <article class="study"><p class="when">۲۰۰۵<span>تا</span>۲۰۱۰</p><div><h3>کارشناسی مهندسی کامپیوتر، نرم‌افزار</h3><p class="place">دانشگاه آزاد اسلامی نجف‌آباد</p></div></article>
+      <article class="work"><p class="when">۲۰۱۳<span>تا</span>۲۰۱۷</p><div><h3>مهندس مخابرات، شبکه‌های دیتا</h3><p class="place">اصفهان</p><ul><li>طراحی و پیکربندی شبکه بر پایهٔ تجهیزات سیسکو</li><li>شبکه‌های TDM و IP/MPLS با دسترسی xDSL، وای‌فای و فیبر نوری</li><li>کارشناس فنی بخش طراحی و بخش مراکز محلی</li><li>تحلیل ترافیک، نگهداری، رفع خرابی و پشتیبانی مشتریان</li></ul></div></article>
+      <article class="study"><p class="when">۲۰۱۵<span>تا</span>۲۰۲۰</p><div><h3>کارشناسی ارشد مهندسی کامپیوتر، نرم‌افزار</h3><p class="place">دانشگاه آزاد اسلامی نجف‌آباد، استاد راهنما: دکتر زهرا بهشتی</p><p>پایان‌نامه: خوشه‌بندی داده‌ها با ترکیب الگوریتم DBSCAN مبتنی بر هسته و الگوریتم جست‌وجوی جانداران همزیست (SOS)</p></div></article>
+      <article class="work"><p class="when">۲۰۱۸<span>تا</span>۲۰۲۶</p><div><h3>مهندس مخابرات، بهینه‌سازی شبکهٔ موبایل</h3><p class="place">اصفهان</p><ul><li>بهینه‌سازی شبکهٔ دسترسی رادیویی (RAN) در نسل ۲ و LTE</li><li>تحلیل روزانهٔ شاخص‌های عملکرد، یافتن سلول‌های ضعیف و اصلاح آن‌ها</li><li>بازبینی و تنظیم پارامترهای شبکه در پیاده‌سازی چندبانده</li><li>برنامه‌ریزی شبکهٔ 5G NR هماهنگ با نسل‌های پیشین، NB-IoT و وای‌فای</li><li>کار با شاخص‌ها، شمارنده‌ها و فرمول‌های RAN هواوی</li><li>رفع مشکلات ثبت‌شدهٔ مشتریان با راهکارهای رادیویی</li></ul></div></article>
+      <article class="study"><p class="when">۲۰۲۳<span>تا</span>امروز</p><div><h3>دکتری مهندسی کامپیوتر، نرم‌افزار</h3><p class="place">دانشگاه اصفهان، استاد راهنما: دکتر افسانه فاطمی</p><p>رساله: نگهداری پیش‌بینانهٔ آگاه از زمینهٔ چندوجهی در سیستم‌های صنعتی مبتنی بر مدل‌های زبانی بزرگ</p></div></article>
+    </div>
+    <div class="steps" id="steps" hidden><button type="button" class="btn plain">مرحلهٔ قبل</button><button type="button" class="btn">مرحلهٔ بعد</button></div>
+  </section>
+
+  <section id="skills">
+    <h2>مهارت‌ها</h2>
+    <div class="panels">
+      <div class="panel ai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/><circle cx="12" cy="12" r="3.5"/></svg><h3>هوش مصنوعی و داده</h3><ul><li dir="auto">مدل‌های زبانی بزرگ</li><li dir="auto">پردازش زبان طبیعی</li><li dir="auto">یادگیری ماشین</li><li dir="auto">داده‌کاوی</li></ul></div>
+      <div class="panel net"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12v9M8 21h8M7.8 16.2a6 6 0 010-8.4M16.2 7.8a6 6 0 010 8.4M5 19A10 10 0 015 5M19 5a10 10 0 010 14"/><circle cx="12" cy="12" r="1.5"/></svg><h3>مخابرات</h3><ul><li dir="auto">بهینه‌سازی 2G، LTE و 5G</li><li dir="auto">پیش‌بینی ترافیک</li><li dir="auto">توسعهٔ پوشش</li><li dir="auto">تنظیم مدل انتشار</li><li dir="auto">Atoll</li><li dir="auto">MapInfo</li><li dir="auto">Actix Analyzer</li><li dir="auto">TEMS Investigation</li><li dir="auto">TEMS Discovery</li><li class="mid" dir="auto">اینترنت اشیا و سلول کوچک</li><li class="mid" dir="auto">OSS Clarity</li><li class="mid" dir="auto">U2022</li></ul></div>
+      <div class="panel code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><h3>برنامه‌نویسی</h3><ul><li dir="auto">Python</li><li dir="auto">C++</li><li class="mid" dir="auto">Matlab</li></ul></div>
+      <div class="panel tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V11M10 21V4M16 21v-7M22 21H2"/></svg><h3>گزارش و هوش تجاری</h3><ul><li dir="auto">Tableau</li><li dir="auto">Power BI</li><li dir="auto">Microsoft Office</li><li dir="auto">LaTeX</li></ul></div>
+    </div>
+    <p class="key"><span>پیشرفته</span><span class="half">متوسط</span><b>انگلیسی در سطح C2</b></p>
+  </section>
+
+  <section id="talks">
+    <h2>افتخارات، تدریس و پژوهش</h2>
+    <div class="wins">
+      <article class="win"><h3>رتبهٔ تک‌رقمی</h3><p>آزمون سراسری دکتری مهندسی کامپیوتر، ۲۰۲۳</p></article>
+      <article class="win two"><h3>نامزد استعداد برتر</h3><p>بنیاد نخبگان استان اصفهان، ۲۰۲۶</p></article>
+    </div>
+    <ul class="talks">
+      <li><b>مدرس شبکه‌های نسل پنجم (5G)</b>دورهٔ تخصصی برای کارکنان مناطق مخابراتی سراسر ایران</li>
+      <li><b>سخنران هوش مصنوعی در کسب‌وکار</b>نمایشگاه فن‌نما</li>
+      <li><b>سخنران هوش مصنوعی در شهر هوشمند</b>کاربرد در خدمات شهری</li>
+      <li><b>هماهنگی دوره‌های هوش مصنوعی</b>برای سازمان‌های دولتی</li>
+    </ul>
+    <a class="paper" href="https://civilica.com/doc/642347"><span>مقالهٔ کنفرانسی، ۲۰۱۷</span><b lang="en" dir="ltr">Incremental update algorithms for frequent patterns based on FP-growth</b><small lang="en" dir="ltr">Najarzadeh, N., Najarzadeh, N., Amirkhani, A.</small></a>
+  </section>
+
+  <section id="courses">
+    <h2>۶۴ دوره و گواهی</h2>
+    <label class="find" hidden>جست‌وجو در دوره‌ها<input id="find" type="search" placeholder="مثلاً 5G یا Docker" autocomplete="off"></label>
+    <div class="tabs" id="tabs" role="group" aria-label="دستهٔ دوره" hidden></div>
+    <p id="found" role="status"></p>
+    <div class="courses" id="list">
+      <div class="group"><h3>هوش مصنوعی</h3><ul><li dir="auto">Large Language Model Agents (برکلی)</li><li dir="auto">Advanced LLM Agents (برکلی)</li><li dir="auto">Generative AI and Symbolic Reasoning (جانز هاپکینز)</li><li dir="auto">AI in Research</li><li dir="auto">AI in Project Management</li><li dir="auto">AI in Education</li><li dir="auto">AI Deep Learning Basics</li><li dir="auto">Fundamentals of Data Engineering</li><li dir="auto">Introduction to Data Networks</li></ul></div>
+      <div class="group"><h3>مخابرات و بی‌سیم</h3><ul><li dir="auto">5G for Everyone (کوالکام)</li><li dir="auto">سمینار 5G</li><li dir="auto">شبکهٔ موبایل از GSM تا 5G</li><li dir="auto">Exploring Telecom Industry</li><li dir="auto">Introduction to RF</li><li dir="auto">Protocols and Communications RAN</li><li dir="auto">Advanced RAN</li><li dir="auto">RAN Optimization and Planning</li><li dir="auto">Optical Communication Systems</li><li dir="auto">NFV Telco Cloud Lab</li><li dir="auto">Huawei CC08</li><li dir="auto">Wireless Communication</li><li dir="auto">Wireless Communications for Everybody (یونسی)</li><li dir="auto">CWNA</li></ul></div>
+      <div class="group"><h3>شبکه و سیسکو</h3><ul><li dir="auto">CCNA</li><li dir="auto">CCNP Switching</li><li dir="auto">CCDA</li><li dir="auto">CVOICE</li><li dir="auto">Network+</li><li dir="auto">GPON</li><li dir="auto">FTTH</li><li dir="auto">GPON FiberHome</li><li dir="auto">Software-Defined Networks</li><li dir="auto">Fundamentals of Cloud Computing</li></ul></div>
+      <div class="group"><h3>امنیت</h3><ul><li dir="auto">SANS SEC542</li><li dir="auto">Security+</li><li dir="auto">Cyber Security</li><li dir="auto">CSCU</li></ul></div>
+      <div class="group"><h3>سیستم و زیرساخت</h3><ul><li dir="auto">LPIC-1</li><li dir="auto">LPIC-2</li><li dir="auto">Linux Essentials</li><li dir="auto">MCSE 2016 (بخش ۱)</li><li dir="auto">Basic Windows Server</li><li dir="auto">DevOps</li><li dir="auto">Docker</li><li dir="auto">Git و GitHub</li><li dir="auto">CI/CD</li><li dir="auto">Ansible</li><li dir="auto">Kubernetes</li><li dir="auto">Prometheus</li><li dir="auto">Grafana</li></ul></div>
+      <div class="group"><h3>داده و برنامه‌نویسی</h3><ul><li dir="auto">هوش تجاری با Tableau</li><li dir="auto">داده‌کاوی</li><li dir="auto">ساختمان داده و انبار داده</li><li dir="auto">Oracle</li><li dir="auto">SQL Server 2014</li><li dir="auto">Java</li><li dir="auto">Python</li><li dir="auto">Advanced Python</li></ul></div>
+      <div class="group"><h3>سایر</h3><ul><li dir="auto">IoT Solutions Architecture</li><li dir="auto">IoT Platforms</li><li dir="auto">Actuators in IoT</li><li dir="auto">سمینار اینترنت اشیا</li><li dir="auto">ITIL Foundation</li><li dir="auto">بلاک‌چین و اقتصاد رمزارزها</li></ul></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>با هم کار کنیم؟</h2>
+  <div class="ways"><a href="mailto:neda.najarzadeh.90@gmail.com" dir="ltr">neda.najarzadeh.90@gmail.com</a><a href="tel:+989130609722" dir="ltr">+98 913 060 9722</a></div>
+  <div class="acts"><a class="btn" href="contact.vcf" download="Neda-Najarzadeh.vcf">ذخیره در مخاطبین</a><button type="button" class="btn plain" id="copy" hidden>کپی ایمیل</button></div>
+</footer>
+</body>
+</html>
