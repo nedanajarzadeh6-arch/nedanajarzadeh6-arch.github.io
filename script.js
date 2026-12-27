@@ -12,21 +12,21 @@ look.addEventListener("click", () => {
 
 // --- the map: [name, colour, text, linked to, place on a wide screen, place on a phone] ---
 const NODES = {
-  me: { links: ["ai", "net", "ind", "city", "teach"], wide: [50, 50], tall: [50, 50] },
+  me: { links: ["ai", "net", "phd", "data", "teach"], wide: [50, 50], tall: [50, 50] },
   ai: { name: "هوش مصنوعی", c: "sky", hub: 1, text: "مدل‌های زبانی بزرگ، پردازش زبان طبیعی و یادگیری ماشین؛ زمینهٔ اصلی پژوهش دکتری.", wide: [70, 27], tall: [73, 27] },
   net: { name: "مخابرات", c: "mint", hub: 1, text: "بیش از ۱۰ سال کار در شبکه‌های موبایل و دیتا.", wide: [28, 30], tall: [25, 29] },
-  ind: { name: "صنعت", c: "coral", hub: 1, text: "به‌کارگیری هوش مصنوعی در صنعت نفت و در نگهداشت تجهیزات برق.", wide: [76, 66], tall: [80, 60] },
-  city: { name: "شهر هوشمند", c: "lemon", hub: 1, text: "راهکارهای هوش مصنوعی برای خدمات شهری و سخنرانی در همین زمینه.", wide: [47, 82], tall: [49, 77] },
-  teach: { name: "آموزش", c: "sky", hub: 1, text: "تدریس شبکه‌های نسل پنجم و سخنرانی دربارهٔ هوش مصنوعی.", wide: [21, 66], tall: [19, 61] },
+  phd: { name: "دکتری", c: "coral", hub: 1, text: "پژوهش دربارهٔ نگهداری پیش‌بینانه با مدل‌های زبانی بزرگ.", wide: [76, 66], tall: [80, 60] },
+  data: { name: "شبکهٔ دیتا", c: "lemon", hub: 1, text: "طراحی و پیکربندی شبکه‌های دیتا و تحلیل ترافیک.", wide: [47, 82], tall: [49, 77] },
+  teach: { name: "آموزش", c: "sky", hub: 1, text: "تدریس شبکه‌های نسل پنجم برای کارکنان مخابرات.", wide: [21, 66], tall: [19, 61] },
   llm: { name: "مدل زبانی", c: "sky", text: "سامانه‌های پرسش و پاسخ و توصیه‌گر با مدل‌های زبانی بزرگ.", links: ["ai"], wide: [90, 15], tall: [84, 12] },
   mining: { name: "داده‌کاوی", c: "sky", text: "پایان‌نامهٔ ارشد دربارهٔ خوشه‌بندی داده و مقاله‌ای دربارهٔ الگوهای پرتکرار.", links: ["ai"], wide: [58, 7], tall: [50, 6] },
   g5: { name: "5G", c: "mint", text: "برنامه‌ریزی و بهینه‌سازی شبکهٔ نسل پنجم، و تدریس آن به کارکنان مخابرات سراسر ایران.", links: ["net", "teach"], wide: [6, 44], tall: [9, 44] },
   lte: { name: "LTE و 2G", c: "mint", text: "بهینه‌سازی شبکهٔ دسترسی رادیویی و تحلیل روزانهٔ شاخص‌های عملکرد.", links: ["net"], wide: [10, 13], tall: [15, 12] },
   fiber: { name: "فیبر نوری", c: "mint", text: "شبکه‌های دیتا با دسترسی PON/FTTx، xDSL و وای‌فای.", links: ["net"], wide: [36, 9], tall: [40, 19] },
-  ups: { name: "خرابی UPS", c: "coral", text: "نگهداشت پیش‌بینانهٔ سیستم‌های برق اضطراری با هوش مصنوعی. در حال انجام.", links: ["ind", "ai"], wide: [87, 46], tall: [85, 42] },
-  oil: { name: "صنعت نفت", c: "coral", text: "راهکارهای هوشمند برای صنعت نفت. پایان‌یافته.", links: ["ind"], wide: [89, 86], tall: [84, 76] },
-  rasad: { name: "رصدیار", c: "lemon", text: "سامانهٔ رصد پژوهشی و خبری فناوری‌های نوین شهری. در حال انجام.", links: ["city", "ai"], wide: [66, 94], tall: [70, 92] },
-  talk: { name: "سخنرانی", c: "sky", text: "نمایشگاه فن‌نما: فرصت‌ها و کاربردهای هوش مصنوعی در کسب‌وکار.", links: ["teach", "city"], wide: [18, 91], tall: [19, 90] },
+  ml: { name: "یادگیری ماشین", c: "coral", text: "خوشه‌بندی داده‌ها و تحلیل الگوها.", links: ["phd", "ai"], wide: [87, 46], tall: [85, 42] },
+  research: { name: "پژوهش", c: "coral", text: "بررسی نقش اطلاعات زمینه‌ای در پیش‌بینی خرابی تجهیزات.", links: ["phd"], wide: [89, 86], tall: [84, 76] },
+  traffic: { name: "تحلیل ترافیک", c: "lemon", text: "بررسی ترافیک شبکه و شاخص‌های عملکرد.", links: ["data", "net"], wide: [66, 94], tall: [70, 92] },
+  training: { name: "نسل پنجم", c: "sky", text: "آموزش مبانی شبکه‌های نسل پنجم.", links: ["teach", "net"], wide: [18, 91], tall: [19, 90] },
 };
 const COLOR = { sky: "#a9baff", mint: "#3ee6b5", coral: "#ff9a87", lemon: "#ffe27a" };
 const box = $("#net"), canvas = $("canvas", box), ctx = canvas.getContext("2d"), tell = $("#tell");
@@ -65,7 +65,7 @@ function pick(n) {
 }
 // until the visitor touches the map, it introduces the nodes one after another
 let tour = 0;
-const order = ["rasad", "ai", "g5", "ups", "teach", "mining", "city", "lte", "oil", "net"];
+const order = ["traffic", "ai", "g5", "ml", "teach", "mining", "data", "lte", "research", "net"];
 function mine() { clearInterval(tour); tour = 0; tell.setAttribute("role", "status"); }
 function settle() { for (const n of nodes) { n.x = n.hx; n.y = n.hy; n.vx = n.vy = 0; } step(0); }
 function size() {
@@ -106,7 +106,7 @@ if (!calm) {
   tour = setInterval(() => { if (seen && !document.hidden) pick(byId[order[++k % order.length]]); }, 3800);
 }
 tell.hidden = false;
-pick(byId.rasad);
+pick(byId.net);
 
 // --- when to warn: made-up signal, normal noise and then wear that ends in a failure on the last day ---
 const DAYS = 120, WEAR = 72, limit = $("#limit"), verdict = $("#verdict");

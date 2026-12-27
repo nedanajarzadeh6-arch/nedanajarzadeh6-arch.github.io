@@ -47,25 +47,13 @@ h3{font-size:1.3rem;font-weight:900;line-height:1.6}
 .tiles article{border-radius:28px;padding:1.6rem;overflow:hidden;color:var(--navy)}
 .tiles em{font-style:normal;font-weight:700;font-size:.9rem;display:block}
 .tiles svg{display:block;width:100%}
-.rasad{background:var(--sun)}.rasad h3{font-size:clamp(2.6rem,9vw,4.4rem);line-height:1.35}
-.rasad circle{fill:var(--navy)}.rasad g circle{fill:#fff}.rasad g path[fill="#f3b531"]{fill:#fff}.rasad g circle{fill:var(--sun)}
-.ray{fill:none;stroke:var(--navy);stroke-width:2.5;stroke-dasharray:3 9;animation:flow 1.6s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-24}}
-.tiles .ups{background:var(--navy);color:#fff}[data-theme=night] .ups{background:var(--blue)}.ups em{color:var(--mint)}
+.tiles .example{background:var(--navy);color:#fff}[data-theme=night] .example{background:var(--blue)}.example em{color:var(--mint)}
 .demo{margin-top:1rem}.demo svg{height:10rem;direction:ltr}
 .demo path,.demo line{fill:none;vector-effect:non-scaling-stroke}
 .trace{stroke:var(--mint);stroke-width:2.5}.limit{stroke:var(--sun);stroke-width:2;stroke-dasharray:8 7}.alert{stroke:var(--sun);stroke-width:5}.fail{stroke:#fff;stroke-width:3}
 .demo label{font-weight:800;display:block;margin-top:.6rem}
 .demo input{width:100%;height:2.4rem;margin:0;accent-color:var(--sun);cursor:pointer}
 #verdict{min-height:3.9em;font-weight:600}.demo small{color:#c4cff7}
-.oil{background:var(--coral)}.tower{background:var(--mint)}
-.oil svg,.tower svg{height:9.5rem;margin-bottom:1rem;overflow:visible}
-.oil path,.tower path{fill:none;stroke:var(--navy);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
-.tiles .fill{fill:var(--navy);stroke:none}
-.beam{transform-origin:120px 62px;animation:nod 3.4s ease-in-out infinite alternate}@keyframes nod{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
-.rod{animation:rod 3.4s ease-in-out infinite alternate}@keyframes rod{from{transform:translateY(11px) scaleY(.93)}to{transform:translateY(-12px) scaleY(1.08)}}
-.waves path{animation:wave 2.1s infinite;opacity:.15}.waves path:nth-child(2){animation-delay:.3s}.waves path:nth-child(3){animation-delay:.6s}@keyframes wave{0%,70%,to{opacity:.15}25%{opacity:1}}
-@media(min-width:60rem){.tiles{grid-template-columns:repeat(12,1fr);gap:1.25rem}.tiles article{padding:2.2rem}.rasad{grid-column:1/-1;display:grid;grid-template-columns:5fr 7fr;align-items:center;gap:3rem}.rasad p{font-size:1.2rem}.ups{grid-column:span 6;grid-row:span 2}.ups .demo svg{height:14rem}.oil,.tower{grid-column:span 6;display:grid;grid-template-columns:13rem 1fr;column-gap:2rem;align-content:center}.oil svg,.tower svg{grid-row:1/5;margin:0}.oil h3,.tower h3{align-self:start}}
 
 /* path */
 .lanes{display:grid;grid-template-columns:auto 1fr;gap:.7rem .9rem;align-items:center;font-weight:700;color:var(--soft)}
